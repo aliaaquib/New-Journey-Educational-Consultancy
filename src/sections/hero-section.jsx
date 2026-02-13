@@ -6,15 +6,15 @@ export default function HeroSection() {
     const [isCopied, setIsCopied] = useState(false);
 
     const logos = [
-        '/assets/companies-logo/instagram.svg',
-        '/assets/companies-logo/framer.svg',
-        '/assets/companies-logo/microsoft.svg',
-        '/assets/companies-logo/huawei.svg',
-        '/assets/companies-logo/walmart.svg',
-        // '/assets/companies-logo/jaiu.svg',
-        // '/assets/companies-logo/jasu.svg',
-        // '/assets/companies-logo/osh.svg',
-        // '/assets/companies-logo/oshi.svg',
+        // '/assets/companies-logo/instagram.svg',
+        // '/assets/companies-logo/framer.svg',
+        // '/assets/companies-logo/microsoft.svg',
+        // '/assets/companies-logo/huawei.svg',
+        // '/assets/companies-logo/walmart.svg',
+        '/assets/companies-logo/jaiu.svg',
+        '/assets/companies-logo/jasu.svg',
+        '/assets/companies-logo/osh.svg',
+        '/assets/companies-logo/oshi.svg',
     ]
 
     const handleCopy = () => {

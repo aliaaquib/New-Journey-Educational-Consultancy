@@ -61,16 +61,16 @@ export default function Footer() {
                     </div>
                 ))}
                 <div className="max-w-80 md:ml-40">
-                    <p className='font-semibold text-gray-800'>Sign up for newsletter</p>
+                    <p className='font-semibold text-gray-800'>Stay Updated on MBBS Opportunities</p>
                     <p className='mt-5 text-sm'>
-                        The latest news, articles and resources, sent to your inbox weekly.
+                        Get the latest updates on admissions, NMC guidelines, university intakes, and important deadlines directly to your inbox.
                     </p>
-                    {/* <div className='flex items-center mt-4'>
+                    <div className='flex items-center mt-4'>
                         <input type="email" className='bg-white w-full border border-gray-300 h-9 px-3 outline-none' />
                         <button className='flex shrink-0 items-center justify-center btn text-white h-9 px-6'>
                             Sign up
                         </button>
-                    </div> */}
+                    </div>
                 </div>
             </div>
             <div className="flex flex-col md:flex-row py-7 mt-12 border-gray-200 md:justify-between max-md:items-center border-t max-md:text-center gap-2 items-end">
